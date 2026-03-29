@@ -1,3 +1,8 @@
-# VCS
-VCS a simple open source video system, aka Video Computer System and yea, its a vhs emulator :)
+# VCS (Video Computer System)
 
+VCS is an open-source VHS-style visual effects toolkit for developers
+
+It allows you to simulate analog video artifacts like noise, distortion,
+and tracking errors in games and applications!
+
+Still in development :D
